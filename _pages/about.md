@@ -41,6 +41,7 @@ E-mail: [yinran_chen@xmu.edu.cn](yinran_chen@xmu.edu.cn)
 
 # <i class="fa fa-rocket" aria-hidden="true"></i> Projects
 
+* 2026.06 - 2028.05, Open Fund of State Key Laboratory of Biomedical Imaging Science and System (医学成像科学与技术系统全国重点实验室开放基金), PI.
 * 2025.01 - 2028.12, National Natural Science Foundation of China (国家自然科学基金面上项目), PI.
 * 2021.01 - 2023.12, National Natural Science Foundation of China (国家自然科学基金青年项目), PI.
 * 2025.05 - 2028.04, Fujian Provincial Natural Science Foundation of China (福建省自然科学基金优青项目), PI.
