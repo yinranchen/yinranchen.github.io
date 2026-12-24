@@ -5,6 +5,20 @@ title: "Teaching"
 
 (Visit [Xiamen University Smart Education Platform](https://course.xmu.edu.cn/) for more information)
 
+## <i class="fa fa-book" aria-hidden="true"></i> 2025 - 2026 
+	
+* Fall: Python Programming (B.S. Course)
+	* Teaching assistant: Haofeng Hu and Kang Liu
+
+* Fall: Python Programming NQ (B.S. Course, Nanqiang College)
+	* Teaching assistant: Jia Yang, Zhimin Wei, and Wenkai Lin
+
+* Fall: Optimization Theory and Algorithms (M.S./Ph.D. Course)
+	* Teaching assistant: Chuling Ye
+
+* Fall: Computational Intelligence (M.S./Ph.D. Course)(Co-teaching with Prof. Yanyun Qu)
+	* Teaching assistant: Jiaqiao Xu
+
 ## <i class="fa fa-book" aria-hidden="true"></i> 2024 - 2025 
 	
 * Spring: Object-Oriented Programming (B.S. Course)

@@ -6,18 +6,6 @@ title: "Students"
 
 ## <i class="fa fa-user-circle" aria-hidden="true"></i> Current
 	
-* Li, Hailong (Master candidate)
-	* 2023 - present, Xiamen University
-	* 2019 - 2023, Zhengzhou University, B.S.
-	
-* Li, Huaying (Master candidate)
-	* 2023 - present, Xiamen University
-	* 2019 - 2023, Shantou University, B.S.
-	
-* Li, Ruoshi (Master candidate)
-	* 2023 - present, Xiamen University
-	* 2019 - 2023, Shantou University, B.S.
-	
 * Yu, Fei (Master candidate)
 	* 2023 - present, Xiamen University
 	* 2019 - 2023, Jiangxi University of Finance and Economics, B.S.
@@ -37,6 +25,19 @@ title: "Students"
 * Huang, Xinyu (Master candidate)
 	* 2025 - present, Xiamen University
 	* 2021 - 2025, University Of Shanghai For Science And Technology, B.S.
+
+* Hu, Haofeng (Master candidate)
+	* 2026 - present, Xiamen University
+	* 2022 - 2026, East China Jiaotong University, B.S.
+
+* Lin, Jianyu (Master candidate)
+	* 2026 - present, Xiamen University
+	* 2022 - 2026, Fujian Normal University, B.S.
+
+* Liu, Kang (Master candidate)
+	* 2026 - present, Xiamen University
+	* 2022 - 2026, Southwest University, B.S.
+
 	
 
 ## <i class="fa fa-graduation-cap" aria-hidden="true"></i> Graduated
@@ -71,3 +72,18 @@ title: "Students"
 	* 2018 - 2022, Harbin University of Science and Technology, B.S.
 	* Thesis: "Research on Multi-Mode Fused Tissue Motion Compensationin Ultrasound Imaging"
 	* \*won National Scholarship for Graduate Students in 2023
+
+* Li, Hailong (M.S.)
+	* 2023 - 2026, Xiamen University, M.S.
+	* 2019 - 2023, Zhengzhou University, B.S.
+	* Thesis: "Research on a Unified Tissue Motion Velocity Field Estimation Method Based on Ultrasound Multi-Mode Fusion"
+	
+* Li, Huaying (M.S.)
+	* 2023 - 2026, Xiamen University, M.S.
+	* 2019 - 2023, Shantou University, B.S.
+	* Thesis: "Research on Interpretable Deep Learning Based Ultrasound Microvascular Imaging"
+	
+* Li, Ruoshi (M.S.)
+	* 2023 - 2026, Xiamen University, M.S.
+	* 2019 - 2023, Shantou University, B.S.
+	* Thesis: "Ultrasound Image Based Automatic Segmentation, Measurement, and Diagnosis of Breast Tumors"
